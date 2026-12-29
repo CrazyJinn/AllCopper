@@ -1,0 +1,12 @@
+# Godot 的导入缓存
+99_game/.godot/
+
+# Python 环境
+.venv/
+
+# 临时文件与缓存
+.tmp/
+.cache/
+
+# 凭证
+settings.json
