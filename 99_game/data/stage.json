@@ -1,0 +1,29 @@
+{
+  "id": "east_ruins",
+  "name": "城东废墟",
+  "kind": "收集型战斗场景",
+  "room_size": [1920, 1080],
+  "entry": "r1",
+  "doc_pool": ["doc_e2", "doc_e3", "doc_e4", "doc_m1", "doc_m2", "doc_l1", "doc_l2"],
+  "doc_chance": { "normal": 0.10, "elite": 0.30, "boss": 0.50 },
+  "clear_reward": { "first": 10, "farm": [5, 10] },
+  "normal_extra": { "chance": 0.6, "pool": ["wire", "copper", "waste_paper"] },
+  "farm_normal": { "pool": ["rat", "boar", "crow"], "kinds": 2, "count": [4, 6] },
+  "chest": {
+    "items": { "notebook": [1, 1], "first_aid": [1, 1] },
+    "batteries": 5
+  },
+  "rooms": [
+    { "id": "r1", "kind": "normal", "name": "教学房", "tutorial": true, "first": ["rat", "rat", "rat"],
+      "exits": [ { "to": "r2", "dir": "right" } ] },
+    { "id": "r2", "kind": "normal", "name": "普通房", "first": ["rat", "rat", "boar"],
+      "exits": [ { "to": "r3", "dir": "right" } ] },
+    { "id": "r3", "kind": "normal", "name": "普通房", "first": ["boar", "crow", "crow"],
+      "exits": [ { "to": "r4", "dir": "right" }, { "to": "hidden", "dir": "up", "require": "no_hit" } ] },
+    { "id": "hidden", "kind": "hidden", "name": "隐藏房", "first": [], "chest": true,
+      "exits": [ { "to": "r4", "dir": "right" } ] },
+    { "id": "r4", "kind": "elite", "name": "精英房", "first": ["bear"],
+      "exits": [ { "to": "r5", "dir": "right" } ] },
+    { "id": "r5", "kind": "boss", "name": "Boss房", "first": ["bear_boss"], "exits": [] }
+  ]
+}

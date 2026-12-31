@@ -1,0 +1,13 @@
+{
+  "beats": {
+    "enter": [ { "speaker": "罗兰", "text": "粮食见底了。城东这片废墟，老莫说还没什么人翻过。", "layout": "mono" } ],
+    "boss": [ { "speaker": "罗兰", "text": "墙上的爪痕比两个人还高。现在退回去，这趟就白来了。", "layout": "mono" } ],
+    "leave": [ { "speaker": "罗兰", "text": "换到的电池比想的多。也许够换个大点的背包。", "layout": "mono" } ],
+    "collection": [ { "speaker": "罗兰", "text": "（占位）这些纸上的日子，和教会说的对不上。", "layout": "mono" } ]
+  },
+  "npc": {
+    "laomo": [ { "speaker": "老莫", "text": "城东的货我按老价收。别空着手回来。", "layout": "talk" } ],
+    "scavenger_boy": [ { "speaker": "拾荒少年", "text": "前几间屋要是没被咬着，仔细看墙。", "layout": "talk" } ],
+    "medic": [ { "speaker": "流浪女医", "text": "被耗子咬了别硬扛，毒是往肉里走的。", "layout": "talk" } ]
+  }
+}

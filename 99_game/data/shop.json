@@ -1,0 +1,18 @@
+{
+  "laomo": {
+    "goods": ["tool_bag"],
+    "prices": { "tool_bag": 60 },
+    "docs": ["doc_m3", "doc_m4", "doc_l3", "doc_l4"],
+    "doc_price": 30
+  },
+  "medic": {
+    "goods": ["first_aid", "biscuit"],
+    "prices": { "first_aid": 8, "biscuit": 3 }
+  },
+  "upgrade_base_cost": 10,
+  "upgrades": [
+    { "id": "hp", "name": "生命上限", "max_level": 5, "per_level": 20 },
+    { "id": "absorb", "name": "护盾吸收率", "max_level": 5, "per_level": 0.05 },
+    { "id": "slots", "name": "背包容量", "max_level": 5, "per_level": 2 }
+  ]
+}

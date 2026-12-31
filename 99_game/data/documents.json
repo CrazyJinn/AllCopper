@@ -1,0 +1,14 @@
+[
+  { "id": "doc_e1", "period": "战前·早期", "type": "日记残页", "source": "hidden", "title": "日记残页·一", "text": "（占位正文）纸页泡得发皱，只认得出半句：那年夏天来得早。" },
+  { "id": "doc_e2", "period": "战前·早期", "type": "报纸残页", "source": "pool", "title": "报纸残页·一", "text": "（占位正文）头版标题被撕掉了。" },
+  { "id": "doc_e3", "period": "战前·早期", "type": "报纸残页", "source": "pool", "title": "报纸残页·二", "text": "（占位正文）广告栏里在推销一种家用电池。" },
+  { "id": "doc_e4", "period": "战前·早期", "type": "日记残页", "source": "pool", "title": "日记残页·二", "text": "（占位正文）写日记的人抱怨电费又涨了。" },
+  { "id": "doc_m1", "period": "战前·中期", "type": "报纸残页", "source": "pool", "title": "报纸残页·三", "text": "（占位正文）社论说一切都在掌握之中。" },
+  { "id": "doc_m2", "period": "战前·中期", "type": "科研报告", "source": "pool", "title": "科研报告·一", "text": "（占位正文）结论一栏被墨水涂黑了。" },
+  { "id": "doc_m3", "period": "战前·中期", "type": "军事指令", "source": "shop", "title": "军事指令·一", "text": "（占位正文）只有编号，没有署名。" },
+  { "id": "doc_m4", "period": "战前·中期", "type": "政府档案", "source": "shop", "title": "政府档案·一", "text": "（占位正文）一枚公章，盖得很用力。" },
+  { "id": "doc_l1", "period": "战前·晚期", "type": "日记残页", "source": "pool", "title": "日记残页·三", "text": "（占位正文）字迹越写越乱。" },
+  { "id": "doc_l2", "period": "战前·晚期", "type": "军事指令", "source": "pool", "title": "军事指令·二", "text": "（占位正文）「向北」两个字被圈了三遍。" },
+  { "id": "doc_l3", "period": "战前·晚期", "type": "科研报告", "source": "shop", "title": "科研报告·二", "text": "（占位正文）最后一页只剩一句：来不及了。" },
+  { "id": "doc_l4", "period": "战前·晚期", "type": "政府档案", "source": "shop", "title": "政府档案·二", "text": "（占位正文）一份没有执行的疏散令。" }
+]

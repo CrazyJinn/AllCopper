@@ -1,0 +1,27 @@
+{
+  "max_hp": 120,
+  "max_shield": 30,
+  "shield_absorb": 0.3,
+  "shield_regen_delay": 5.0,
+  "shield_regen": 1.0,
+  "damage": 10,
+  "bullet_speed": 900,
+  "fire_interval": 0.25,
+  "mag_size": 30,
+  "reload_time": 1.5,
+  "move_speed": 180,
+  "roll_speed": 400,
+  "roll_duration": 0.3,
+  "roll_cooldown": 0.5,
+  "base_slots": 12,
+  "grenade": {
+    "cooldown": 5.0,
+    "radius": 150,
+    "shield_damage": 60
+  },
+  "radius": 18,
+  "poison": {
+    "dps": 2,
+    "duration": 5.0
+  }
+}

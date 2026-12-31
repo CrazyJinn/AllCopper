@@ -1,0 +1,33 @@
+[
+  {
+    "id": "rat", "name": "辐射巨鼠", "role": "normal", "color": "#b9b2a3", "size": 16,
+    "hp": 30, "shield": 0, "attack": 8, "speed": 150,
+    "attack_range": 46, "attack_cooldown": 1.0, "poison": true,
+    "drops": { "essence": [1, 1] }
+  },
+  {
+    "id": "boar", "name": "钢鬃野猪", "role": "normal", "color": "#8c6f52", "size": 22,
+    "hp": 80, "shield": 0, "attack": 12, "charge_attack": 25, "speed": 110,
+    "attack_range": 52, "attack_cooldown": 1.6, "charge": true, "shoot": true,
+    "drops": { "essence": [1, 1], "hide": [1, 1] }
+  },
+  {
+    "id": "crow", "name": "骨翼鸦", "role": "normal", "color": "#6d7480", "size": 14,
+    "hp": 40, "shield": 0, "attack": 12, "speed": 200,
+    "attack_range": 44, "attack_cooldown": 1.2, "dive": true,
+    "drops": { "essence": [1, 1] }
+  },
+  {
+    "id": "bear", "name": "裂变熊", "role": "elite", "color": "#8e2f2f", "size": 34,
+    "hp": 300, "shield": 30, "attack": 20, "speed": 90,
+    "attack_range": 70, "attack_cooldown": 1.8, "berserk": true,
+    "drops": { "essence": [3, 3], "hide": [1, 1], "first_aid": [1, 1] }
+  },
+  {
+    "id": "bear_boss", "name": "裂变熊头目", "role": "boss", "color": "#5e1a2e", "size": 48,
+    "hp": 800, "shield": 60, "attack": 25, "speed": 100,
+    "attack_range": 78, "attack_cooldown": 1.6, "berserk": true,
+    "summon": { "type": "rat", "count": 3, "at": 0.5 },
+    "drops": { "essence": [5, 5], "hide": [2, 2] }
+  }
+]

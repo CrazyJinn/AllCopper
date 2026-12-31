@@ -1,0 +1,2 @@
+# shell 脚本必须是 LF 行尾，CRLF 会让 bash 读不懂
+*.sh text eol=lf

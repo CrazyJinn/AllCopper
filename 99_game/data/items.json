@@ -1,0 +1,12 @@
+[
+  { "id": "battery", "name": "纽扣电池", "category": "货币", "stack": 0, "sell": 0 },
+  { "id": "essence", "name": "怪物精粹", "category": "材料", "stack": 5, "sell": 1 },
+  { "id": "wire", "name": "铁丝", "category": "材料", "stack": 5, "sell": 1 },
+  { "id": "copper", "name": "铜碎片", "category": "材料", "stack": 5, "sell": 2 },
+  { "id": "waste_paper", "name": "废纸", "category": "材料", "stack": 5, "sell": 1 },
+  { "id": "hide", "name": "兽皮", "category": "材料", "stack": 5, "sell": 2 },
+  { "id": "biscuit", "name": "压缩饼干", "category": "消耗品", "stack": 3, "sell": 1, "heal": 30 },
+  { "id": "first_aid", "name": "急救针", "category": "消耗品", "stack": 3, "sell": 4, "heal_full": true },
+  { "id": "notebook", "name": "泡水笔记本", "category": "文献载体", "stack": 1, "sell": 0, "document": "doc_e1" },
+  { "id": "tool_bag", "name": "拾荒者的工具包", "category": "装备", "stack": 1, "sell": 0, "capacity": 4 }
+]
